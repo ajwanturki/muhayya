@@ -4,6 +4,10 @@ AI-Assisted Wheelchair Accessibility Assessment
 
 [Portfolio case study](https://ajwanturki.github.io/projects/wheelchair-accessibility.html)
 
+[Live interactive demo](https://muhayya-ai.github.io/)
+
+> The interactive demo showcases the platform interface and assessment workflow using simulated results.
+
 ## Project details
 
 - **Field:** Artificial Intelligence · Computer Vision · Accessibility
